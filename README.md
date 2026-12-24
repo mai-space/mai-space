@@ -209,13 +209,13 @@ They are built with LaTeX.
 
 <div align="center">
 
-*"Experience is the name everyone gives to their mistakes." — Oscar Wilde*
+*"Make it work, make it right, make it fast." — Kent Beck*
 
 </div>
 
 ---
 
-**🌙 Night owl coding** | **🤖 Last auto-update:** December 24, 2026 at 04:43 UTC
+**☀️ Afternoon development** | **🤖 Last auto-update:** December 24, 2026 at 15:21 UTC
 
 <!-- DYNAMIC_CONTENT_END -->
 
